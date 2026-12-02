@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file fuzz_canopen_client.cpp
  * @brief Fuzz target: the driver over a CAN bus whose frames and faults the fuzzer controls.
@@ -35,6 +37,7 @@
 #include <cstdlib>
 #include <type_traits>
 
+#include "../bit_cast_compat.hpp"
 #include "canopen_client.hpp"
 #include "mock_canopen_client.hpp"
 
@@ -322,7 +325,8 @@ private:
       call([&] { return client_.Poll(in_.Byte() * 400U); });
       break;
     case 2: {
-      const auto command = std::bit_cast<NmtCommand>(static_cast<uint8_t>(in_.Byte() % 0x84U));
+      const auto command =
+          kb_test_compat::BitCast<NmtCommand>(static_cast<uint8_t>(in_.Byte() % 0x84U));
       const uint8_t node = pickNode();
       if (command == NmtCommand::Stop) {
         safety([&] { return client_.SendNmt(command, node); });

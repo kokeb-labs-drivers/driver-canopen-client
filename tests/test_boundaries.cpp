@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_boundaries.cpp
  * @brief Both sides of every numeric limit: the last accepted value and the first refused one.

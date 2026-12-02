@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_kconfig.cpp
  * @brief KconfigDefaults(): Config{} without Kconfig, the menuconfig values with it (KCONFIG_SET).

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_lifecycle.cpp
  * @brief Start-up, shutdown, configuration, the transmit-only port, the optional Log hook, error

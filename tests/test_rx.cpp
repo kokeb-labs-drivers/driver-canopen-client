@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_rx.cpp
  * @brief The receive path: NMT, heartbeat, node guarding, EMCY, SYNC and TPDO, against the

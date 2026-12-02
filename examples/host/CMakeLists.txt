@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-canopen-client authors
 # =============================================================================
 # CANOPEN_CLIENT driver: host example (any PC, no hardware)
 # =============================================================================

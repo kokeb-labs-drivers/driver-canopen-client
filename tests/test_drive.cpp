@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_drive.cpp
  * @brief The CiA 402 drive helpers against the simulated drive state machine.
@@ -5,6 +7,7 @@
 #include <bit>
 #include <cstdint>
 
+#include "bit_cast_compat.hpp"
 #include "rig.hpp"
 
 using canopen_client::CanFrame;
@@ -239,7 +242,7 @@ TEST_CASE("A mode the display never shows is a device fault") {
   r.n5.drive.mode_latency_us = 10'000'000;
   const auto e = r.client.SetDriveMode(5, OperationMode::Homing, {}, Verify::ReadBack);
   CHECK(!e.ok() && e.error == Error::DeviceFault);
-  CHECK(r.client.SetDriveMode(5, std::bit_cast<OperationMode>(static_cast<int8_t>(-1)))
+  CHECK(r.client.SetDriveMode(5, kb_test_compat::BitCast<OperationMode>(static_cast<int8_t>(-1)))
             .ok()); // manufacturer-specific
   CHECK_EQ(r.n5.drive.mode, -1);
   r.n6.responds = false;

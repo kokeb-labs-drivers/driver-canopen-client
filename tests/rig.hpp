@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file rig.hpp
  * @brief A started client on the simulated bus with nodes 5 and 6, shared by the client tests.

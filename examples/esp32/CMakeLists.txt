@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-canopen-client authors
 # =============================================================================
 # CANOPEN_CLIENT driver: ESP-IDF examples (ESP32-C6)
 # =============================================================================

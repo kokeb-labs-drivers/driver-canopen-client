@@ -6,12 +6,6 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
-### Fixed
-
-- Drive waits are pinned to `drive_timeout_us` by tests on a slow node; `DriveResetFault()` uses one clock for both
-  waits and leaves the controlword at 0x0000; `ReadRawSdo()`/`WriteRawSdo()` drain stale replies first; a boot-up
-  frame during a guard request is no longer taken as the guard reply.
-
 ### Added
 
 - CANopen client driver, first version: NMT master, SDO client (expedited and segmented, with the node's abort
@@ -19,3 +13,21 @@ version bump (a minor bump before 1.0).
   the profile's order, store and restore parameters, and CiA 402 drive helpers, over a classic CAN frame port
   (`CanInterface`: `Send`, `Receive`, `NowUs`). Not verified on hardware.
 - Host example, ESP32 TWAI example, and tests against an independent model of the bus, its nodes and a drive.
+- Declares its hardware level in `driver.yml` (`hardware.level: H0`, host model only) and in the README badge; nothing
+  in this driver is verified on a chip.
+
+### Changed
+
+- Takes driver-template #45: `tools/preflight.sh --container` also runs the ESP32 example builds and the MISRA scan, and
+  the host tests accept the GCC 10 floor.
+- Builds and passes its tests with the declared compiler floor, GCC 10 and Clang 13 (`language.compilers`), as the
+  weekly floor job checks.
+- The `_u8`, `_u16` and `_u32` literal operators are `constexpr` instead of `consteval` on Clang 13 (Clang 13 leaves a
+  consteval call in a template member unevaluated and then fails to link); a literal that does not fit is still a
+  compile error where it is a constant expression, and traps where it is not. Other compilers are unchanged.
+
+### Fixed
+
+- Drive waits are pinned to `drive_timeout_us` by tests on a slow node; `DriveResetFault()` uses one clock for both
+  waits and leaves the controlword at 0x0000; `ReadRawSdo()`/`WriteRawSdo()` drain stale replies first; a boot-up
+  frame during a guard request is no longer taken as the guard reply.

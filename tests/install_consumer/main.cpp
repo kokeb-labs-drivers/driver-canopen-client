@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file main.cpp
  * @brief Builds the driver from the installed package only: headers, version header and .ipp.
