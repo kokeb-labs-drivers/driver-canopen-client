@@ -10,6 +10,7 @@ CANopen to the nodes on that bus (1 Features, 2 Applications, 3 Description, [p.
 [![CI](https://github.com/kokeb-labs-drivers/driver-canopen-client/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kokeb-labs-drivers/driver-canopen-client/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![C++20](https://img.shields.io/badge/C%2B%2B-20-informational)](docs/installation.md#requirements)
+[![Hardware: H0](https://img.shields.io/badge/hardware-H0%20host%20model-lightgrey)](docs/testing.md#on-hardware)
 
 **Documentation: [`docs/`](docs/index.md)**, with the API reference built by Doxygen ([how](docs/api-reference.md)).
 The site at <https://kokeb-labs-drivers.github.io/driver-canopen-client/> opens when the repository is public.

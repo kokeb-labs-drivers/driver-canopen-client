@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file my_port.hpp
  * @brief The CAN port shown on the Quickstart and Porting pages, compiled by the host build.

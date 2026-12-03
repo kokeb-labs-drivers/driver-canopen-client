@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file receive_narrowed.cpp
  * @brief Must NOT compile: a Receive hook with a narrower timeout would truncate long waits, so

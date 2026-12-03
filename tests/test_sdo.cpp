@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_sdo.cpp
  * @brief The SDO client against the simulated node: transfers, aborts, timeouts, stale replies.

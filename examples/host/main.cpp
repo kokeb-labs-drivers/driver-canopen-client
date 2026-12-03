@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file main.cpp
  * @brief The CANopen client driver on your PC: start a simulated drive node, configure a PDO,

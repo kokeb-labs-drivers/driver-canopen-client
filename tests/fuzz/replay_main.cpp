@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file replay_main.cpp
  * @brief Runs a fuzz target over saved inputs, for compilers without libFuzzer.

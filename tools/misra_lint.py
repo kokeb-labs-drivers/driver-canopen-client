@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-canopen-client authors
 """Local lint for the defect classes the MISRA C++:2023 scan (CodeQL) reported on a driver's first CI run.
 
 A token-level heuristic, standard library only. It tolerates false negatives (the CI scan stays the authority) and

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_hardening.cpp
  * @brief Safety-path, bound and reply-validity tests: each one fails on a one-edit mutant of the

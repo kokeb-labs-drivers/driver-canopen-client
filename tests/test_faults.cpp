@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_faults.cpp
  * @brief A failure at every send and every receive of a multi-step call is reported and leaves a

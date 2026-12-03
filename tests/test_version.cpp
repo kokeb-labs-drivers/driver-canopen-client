@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated canopen_client_version.h, so they cannot drift

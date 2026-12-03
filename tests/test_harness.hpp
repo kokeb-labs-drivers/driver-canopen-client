@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-canopen-client authors
 /**
  * @file test_harness.hpp
  * @brief A dependency-free test registry and check macros for the host tests.
@@ -8,6 +10,7 @@
 #ifndef CANOPEN_CLIENT_TEST_HARNESS_HPP
 #define CANOPEN_CLIENT_TEST_HARNESS_HPP
 
+#include "bit_cast_compat.hpp"
 #include <bit>
 #include <cstdint>
 #include <cstdio>
@@ -19,7 +22,7 @@ namespace ut {
 template <typename E>
 E RawEnum(uint8_t raw) {
   static_assert(sizeof(E) == sizeof(uint8_t));
-  return std::bit_cast<E>(raw);
+  return kb_test_compat::BitCast<E>(raw);
 }
 
 using TestFn = void (*)();
