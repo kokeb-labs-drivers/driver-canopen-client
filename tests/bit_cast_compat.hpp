@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 #ifndef KB_TEST_BIT_CAST_COMPAT_HPP
 #define KB_TEST_BIT_CAST_COMPAT_HPP
 // `std::bit_cast` for the tests, which also build with the declared compiler floor (GCC 10, Clang

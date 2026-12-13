@@ -1,7 +1,7 @@
 /**
  * @file canopen_client.hpp
  * @brief CANopen client driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-canopen-client authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `canopen_client::Client<Port>` is a CANopen master/client over a classic CAN port (see

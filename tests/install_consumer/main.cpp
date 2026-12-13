@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file main.cpp
  * @brief Builds the driver from the installed package only: headers, version header and .ipp.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_protocol.cpp
  * @brief The frame codecs against byte vectors written out by hand from the protocol layouts.

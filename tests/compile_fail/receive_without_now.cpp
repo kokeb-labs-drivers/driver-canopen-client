@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file receive_without_now.cpp
  * @brief Must NOT compile: a port that receives needs a clock for the timeouts, so `Receive` and

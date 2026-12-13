@@ -1,7 +1,7 @@
 /**
  * @file canopen_client.ipp
  * @brief CANopen client driver implementation, included by `canopen_client.hpp`.
- * @copyright Copyright (c) 2026 The driver-canopen-client authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  */
 #ifndef CANOPEN_CLIENT_IPP
 #define CANOPEN_CLIENT_IPP

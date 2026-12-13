@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_pdo.cpp
  * @brief PDO configuration over SDO in the profile's order, and PDO transfer, against the simulated

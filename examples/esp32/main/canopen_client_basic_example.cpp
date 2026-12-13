@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file canopen_client_basic_example.cpp
  * @brief Start the CANopen client from the menuconfig values, start node 5 and log its heartbeat

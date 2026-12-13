@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file ports.cpp
  * @brief The ports shown on the Porting page: transmit-only and with every optional hook. Compiled,

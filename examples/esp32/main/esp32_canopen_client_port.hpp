@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file esp32_canopen_client_port.hpp
  * @brief ESP-IDF port for the CANopen client driver: the TWAI controller for the frames, esp_timer

@@ -3,7 +3,7 @@
  * @file canopen_client_can_interface.hpp
  * @brief The CAN port of the CANopen client driver: the CRTP base and the `CanPort` and
  * `CanRxPort` concepts.
- * @copyright Copyright (c) 2026 The driver-canopen-client authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver reaches the bus through hooks on a class you derive from

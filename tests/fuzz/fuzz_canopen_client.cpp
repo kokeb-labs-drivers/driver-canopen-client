@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file fuzz_canopen_client.cpp
  * @brief Fuzz target: the driver over a CAN bus whose frames and faults the fuzzer controls.
