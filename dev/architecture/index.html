@@ -963,7 +963,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into CAN frames (SDO requests, NMT commands, SYNC, PDOs) and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port puts each frame on the bus and hands received frames back. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a> <code>CanInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a> <code>CanInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <table>
 <thead>
@@ -976,22 +976,22 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/src/canopen_client.ipp"><code>src/canopen_client.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/src/canopen_client.ipp"><code>src/canopen_client.ipp</code></a></td>
 <td><code>Client&lt;Port&gt;</code>: lifecycle, the one request in flight, SDO transfers, the receive router, node table, EMCY queue, PDO configuration, the drive state machine</td>
 </tr>
 <tr>
 <td>Protocol</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/inc/canopen_client_protocol.hpp"><code>inc/canopen_client_protocol.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/inc/canopen_client_protocol.hpp"><code>inc/canopen_client_protocol.hpp</code></a></td>
 <td>Pure <code>constexpr</code> frame builders and parsers: NMT, SDO, heartbeat, EMCY, SYNC, PDO, statusword decode; no state, no port</td>
 </tr>
 <tr>
 <td>Types</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/inc/canopen_client_types.hpp"><code>inc/canopen_client_types.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/inc/canopen_client_types.hpp"><code>inc/canopen_client_types.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code>, presets, identifiers, capacities</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7423583209e29c6f337a515dc10b84433b803fac/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/1c04d6d51537bcceee8e4b7261b3f47032cad9a8/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a></td>
 <td>The CRTP base, the <code>CanPort</code> and <code>CanRxPort</code> concepts</td>
 </tr>
 <tr>
@@ -1131,7 +1131,7 @@ sleeps only through the port's <code>Receive()</code> and takes no lock.</p>
     
   </nav>
   
-    <div class="md-copyright__highlight">Copyright (c) 2026 The driver-canopen-client authors</div>
+    <div class="md-copyright__highlight">Copyright (c) 2026 Kokeb Labs</div>
   
 </div>
       
