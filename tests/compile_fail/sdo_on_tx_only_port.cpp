@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file sdo_on_tx_only_port.cpp
  * @brief Must NOT compile: a transmit-only port cannot read a reply, so the calls that need one are

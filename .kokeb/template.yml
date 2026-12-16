@@ -12,7 +12,7 @@ description: "A generic, product-agnostic CANopen client: NMT master, SDO client
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-canopen-client"
-author: "The driver-canopen-client authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: null
 platforms: [host, esp32]

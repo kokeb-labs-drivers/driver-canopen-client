@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file quickstart.cpp
  * @brief The Quickstart page's example, compiled by the host build (never run).

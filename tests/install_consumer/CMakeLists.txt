@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-canopen-client authors
+# Copyright (c) 2026 Kokeb Labs
 # A project outside the source tree that uses only the installed package:
 # find_package(canopen_client) and canopen_client::canopen_client. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

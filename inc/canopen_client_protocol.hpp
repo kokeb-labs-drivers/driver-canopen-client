@@ -2,7 +2,7 @@
  * @file canopen_client_protocol.hpp
  * @brief The CANopen frame codecs: pure functions that build and decode NMT, SYNC, SDO, heartbeat,
  * EMCY and PDO frames and the drive statusword. No I/O, no state.
- * @copyright Copyright (c) 2026 The driver-canopen-client authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Every builder validates its arguments and returns `Error::InvalidArgument` for a bad one, so no

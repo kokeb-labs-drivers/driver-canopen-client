@@ -2,7 +2,7 @@
  * @file canopen_client_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the `CONFIG_CANOPEN_CLIENT_*` Kconfig
  * options.
- * @copyright Copyright (c) 2026 The driver-canopen-client authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Include it only where menuconfig should choose the defaults; without Kconfig `KconfigDefaults()`
  * equals `Config{}`. One configuration per program: every translation unit of one program must see

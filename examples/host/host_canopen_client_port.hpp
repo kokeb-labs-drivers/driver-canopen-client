@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-canopen-client authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file host_canopen_client_port.hpp
  * @brief The host port: the driver's CAN hooks over a simulated bus with CANopen nodes, so the

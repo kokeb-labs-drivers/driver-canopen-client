@@ -2,7 +2,7 @@
  * @file canopen_client_types.hpp
  * @brief Public types of the CANopen client driver: errors, `Result<T>`, the CAN frame, the
  * protocol vocabulary (NMT, SDO, EMCY, PDO, drive states) and the configuration.
- * @copyright Copyright (c) 2026 The driver-canopen-client authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver speaks classic CAN with 11-bit identifiers. Everything here is a plain value type; the

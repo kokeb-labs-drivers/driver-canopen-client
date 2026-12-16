@@ -15,7 +15,7 @@ site_name: CANOPEN_CLIENT Driver
 site_description: >-
   A generic, product-agnostic CANopen client: NMT master, SDO client, heartbeat, EMCY, SYNC, PDO helpers and a CiA 402 drive state machine over a classic CAN frame port.
 repo_url: https://github.com/kokeb-labs-drivers/driver-canopen-client
-copyright: Copyright (c) 2026 The driver-canopen-client authors
+copyright: Copyright (c) 2026 Kokeb Labs
 docs_dir: ../docs
 # Repository knowledge pages, managed by the template: read in the repository, linked from the skills, not in the site.
 not_in_nav: |
