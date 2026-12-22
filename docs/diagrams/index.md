@@ -195,3 +195,21 @@ Drawn from:
 
 - `public calls` in [`inc/canopen_client.hpp`](../../inc/canopen_client.hpp)
 - `CanInterface` in [`inc/canopen_client_can_interface.hpp`](../../inc/canopen_client_can_interface.hpp)
+
+## One SDO read through the layers
+
+<!-- figure: one-call-through-the-layers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="one-call-through-the-layers.dark.svg">
+  <img src="one-call-through-the-layers.svg"
+    alt="One call through the layers: your code calls SdoUpload(), the client sends the request frame through
+    your port, waits for the node's reply and returns the bytes to your code.">
+</picture>
+<!-- /figure -->
+
+Hardware description: [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
+
+Drawn from:
+
+- [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
+- [`src/canopen_client.ipp`](../../src/canopen_client.ipp)
