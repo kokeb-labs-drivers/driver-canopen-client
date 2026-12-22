@@ -3,7 +3,6 @@
 nav:
   - Home: index.md
   - Get started:
-      - Learn: learn.md
       - Quickstart: quickstart.md
       - Installation: installation.md
       - Platforms: platforms.md
