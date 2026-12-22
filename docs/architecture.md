@@ -20,6 +20,19 @@ How the driver is built: the core, the port contract, and your port.
 | Port contract | [`inc/canopen_client_can_interface.hpp`](../inc/canopen_client_can_interface.hpp) | The CRTP base, the `CanPort` and `CanRxPort` concepts |
 | Platform port | Your class | The CAN controller: `EnsureInitialized`, `Send`, `Receive`, `NowUs`, optionally `Log` |
 
+## One call through the layers
+
+The figure follows one `SdoUpload()` call from your code through the client and your CAN port to the node and back.
+
+<!-- figure: one-call-through-the-layers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/one-call-through-the-layers.dark.svg">
+  <img src="diagrams/one-call-through-the-layers.svg"
+    alt="One call through the layers: your code calls SdoUpload(), the client sends the request frame through
+    your port, waits for the node's reply and returns the bytes to your code.">
+</picture>
+<!-- /figure -->
+
 ## Two port levels
 
 A port with `EnsureInitialized()` and `Send()` satisfies `CanPort`: the client can command (`SendNmt`, `SendSync`,
