@@ -76,7 +76,7 @@
 
 
     
-  <link rel="stylesheet" href="../assets/kokeb/kokeb.css">
+  <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
 
     
       
@@ -985,7 +985,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into CAN frames (SDO requests, NMT commands, SYNC, PDOs) and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port puts each frame on the bus and hands received frames back. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a> <code>CanInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a> <code>CanInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <table>
 <thead>
@@ -998,22 +998,22 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/src/canopen_client.ipp"><code>src/canopen_client.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/inc/canopen_client.hpp"><code>inc/canopen_client.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/src/canopen_client.ipp"><code>src/canopen_client.ipp</code></a></td>
 <td><code>Client&lt;Port&gt;</code>: lifecycle, the one request in flight, SDO transfers, the receive router, node table, EMCY queue, PDO configuration, the drive state machine</td>
 </tr>
 <tr>
 <td>Protocol</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/inc/canopen_client_protocol.hpp"><code>inc/canopen_client_protocol.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/inc/canopen_client_protocol.hpp"><code>inc/canopen_client_protocol.hpp</code></a></td>
 <td>Pure <code>constexpr</code> frame builders and parsers: NMT, SDO, heartbeat, EMCY, SYNC, PDO, statusword decode; no state, no port</td>
 </tr>
 <tr>
 <td>Types</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/inc/canopen_client_types.hpp"><code>inc/canopen_client_types.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/inc/canopen_client_types.hpp"><code>inc/canopen_client_types.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Config</code>, presets, identifiers, capacities</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/inc/canopen_client_can_interface.hpp"><code>inc/canopen_client_can_interface.hpp</code></a></td>
 <td>The CRTP base, the <code>CanPort</code> and <code>CanRxPort</code> concepts</td>
 </tr>
 <tr>
@@ -1033,8 +1033,30 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Participants, left to right: Your code, Client<Port> and Your port. The steps run from top to bottom. Your code sends SdoUpload(node, index, sub, out) to Client<Port>. A note over Client<Port> and Your port says: a Stopped node is refused, no frame sent. Client<Port> sends Send: SDO upload request to Your port. Your port returns true to Client<Port>. Client<Port> sends Receive(frame, timeout) to Your port. Your port returns the node's SDO reply to Client<Port>. A note over Client<Port> and Your port says: other frames meanwhile are kept, not lost. A note over Client<Port> and Your port says: 4 bytes or fewer here; more in segments. Client<Port> returns Result<std::size_t>{bytes} to Your code.</p>
-<p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/92ccb0f9c2a392a1c4bf9d663bf4e3e44cfba425/src/canopen_client.ipp"><code>src/canopen_client.ipp</code></a>.</p>
+<p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-canopen-client/blob/7d48b8a77d6ce46819d93a8242c34446a5c06af0/src/canopen_client.ipp"><code>src/canopen_client.ipp</code></a>.</p>
 </details>
+<details class="kb-figure-steps">
+<summary>Step through this figure</summary>
+<div class="kb-walk">
+<ol class="kb-stack" id="kb-seq-one-call-through-the-layers-1" aria-label="Participants of the figure">
+<li data-layer="app"><span><b>Your code</b></span></li>
+<li data-layer="core"><span><b>Client&lt;Port&gt;</b></span></li>
+<li data-layer="port"><span><b>Your port</b></span></li>
+</ol>
+<div class="kb-tour" data-stack="kb-seq-one-call-through-the-layers-1">
+<div class="kb-tour__step" data-layer="app core"><p><strong>Your code</strong> calls <strong>Client&lt;Port&gt;</strong>: <code>SdoUpload(node, index, sub, out)</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Client&lt;Port&gt;</strong> and <strong>Your port</strong>: a Stopped node is refused, no frame sent</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Client&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Send: SDO upload request</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>Client&lt;Port&gt;</strong> with <code>true</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Client&lt;Port&gt;</strong> calls <strong>Your port</strong>: <code>Receive(frame, timeout)</code></p></div>
+<div class="kb-tour__step" data-layer="port core"><p><strong>Your port</strong> answers <strong>Client&lt;Port&gt;</strong> with <code>the node's SDO reply</code></p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Client&lt;Port&gt;</strong> and <strong>Your port</strong>: other frames meanwhile are kept, not lost</p></div>
+<div class="kb-tour__step" data-layer="core port"><p><strong>Client&lt;Port&gt;</strong> and <strong>Your port</strong>: 4 bytes or fewer here; more in segments</p></div>
+<div class="kb-tour__step" data-layer="core app"><p><strong>Client&lt;Port&gt;</strong> answers <strong>Your code</strong> with <code>Result&lt;std::size_t&gt;{bytes}</code></p></div>
+</div>
+</div>
+</details>
+
 <h2 id="two-port-levels">Two port levels<a class="headerlink" href="#two-port-levels" title="Permanent link">&para;</a></h2>
 <p>A port with <code>EnsureInitialized()</code> and <code>Send()</code> satisfies <code>CanPort</code>: the client can command (<code>SendNmt</code>, <code>SendSync</code>,
 <code>SendRpdo</code>, <code>SdoDownloadUnconfirmed</code>). Adding <code>Receive()</code> and <code>NowUs()</code> satisfies <code>CanRxPort</code> and enables everything
@@ -1201,7 +1223,7 @@ sleeps only through the port's <code>Receive()</code> and takes no lock.</p>
   
       <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
       
-    <script>
+    <script defer src="../assets/kokeb/kb-learn.js"></script><script>
     (function () {
       function fix() {
         var buttons = document.querySelectorAll(".md-version__current");
