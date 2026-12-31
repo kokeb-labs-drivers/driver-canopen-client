@@ -54,15 +54,21 @@ struct Registrar {
   }
 };
 
+/// Only the first failures are printed: a check inside a long sweep can fail very often, and ctest
+/// holds the whole output in memory.
+inline constexpr int kMaxPrintedFailures = 100;
+
 inline void ReportFailure(const char* file, int line, const char* what) {
-  ++GetRegistry().failures;
-  std::printf("    FAIL %s:%d: %s\n", file, line, what);
+  if (++GetRegistry().failures <= kMaxPrintedFailures) {
+    std::printf("    FAIL %s:%d: %s\n", file, line, what);
+  }
 }
 
 inline void ReportFailureValues(const char* file, int line, const char* what, long long a,
                                 long long b) {
-  ++GetRegistry().failures;
-  std::printf("    FAIL %s:%d: %s (%lld vs %lld)\n", file, line, what, a, b);
+  if (++GetRegistry().failures <= kMaxPrintedFailures) {
+    std::printf("    FAIL %s:%d: %s (%lld vs %lld)\n", file, line, what, a, b);
+  }
 }
 
 } // namespace ut
