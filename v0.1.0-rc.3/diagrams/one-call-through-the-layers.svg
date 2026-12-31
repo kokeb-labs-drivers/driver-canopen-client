@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="587" viewBox="0 0 630 587" role="img" aria-labelledby="one-call-through-the-layers-title one-call-through-the-layers-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="one-call-through-the-layers-title">One SDO read through the layers</title>
+<desc id="one-call-through-the-layers-desc">One call through the layers: your code calls SdoUpload(), the client sends the request frame through your port, waits for the node's reply and returns the bytes to your code.</desc>
+<defs><marker id="one-call-through-the-layers-arrow-rail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7C8798"/></marker></defs>
+<rect x="0.5" y="0.5" width="629" height="586" rx="16" fill="#FFFFFF" stroke="#E2E7EE"/>
+<text x="32" y="54.8" font-size="26" font-weight="700" fill="#0E1726">One SDO read through the layers</text>
+<rect x="32" y="70.8" width="566" height="1" fill="#E2E7EE"/>
+<path d="M104.7 144.8 L104.7 590.8" fill="none" stroke="#738093" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M336.8 144.8 L336.8 590.8" fill="none" stroke="#738093" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M525.3 144.8 L525.3 590.8" fill="none" stroke="#738093" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M108.7 180.8 L332.8 180.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M340.8 276.8 L521.3 276.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M521.3 320.8 L340.8 320.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M340.8 364.8 L521.3 364.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M521.3 408.8 L340.8 408.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M332.8 556.8 L108.7 556.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<rect x="39.7" y="88.8" width="130" height="52" rx="10" fill="#FDF0FF" stroke="#A21CAF" stroke-width="1.4"/>
+<rect x="39.7" y="96.8" width="4" height="36" rx="2" fill="#A21CAF"/>
+<rect x="266.1" y="88.8" width="141.5" height="52" rx="10" fill="#EAF7EF" stroke="#15803D" stroke-width="1.4"/>
+<rect x="266.1" y="96.8" width="4" height="36" rx="2" fill="#15803D"/>
+<rect x="460.3" y="88.8" width="130" height="52" rx="10" fill="#E6F6F4" stroke="#0B7A72" stroke-width="1.4"/>
+<rect x="460.3" y="96.8" width="4" height="36" rx="2" fill="#0B7A72"/>
+<rect x="266.8" y="208.8" width="328.4" height="41" rx="10" fill="#FFF5E3" stroke="#F1CF93" stroke-width="1"/>
+<rect x="266.8" y="436.8" width="328.4" height="41" rx="10" fill="#FFF5E3" stroke="#F1CF93" stroke-width="1"/>
+<rect x="266.8" y="488.8" width="328.4" height="41" rx="10" fill="#FFF5E3" stroke="#F1CF93" stroke-width="1"/>
+<text x="107.7" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#86198F">Your code</text>
+<text x="339.8" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#14532D">Client&lt;Port&gt;</text>
+<text x="528.3" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#0B5F59">Your port</text>
+<rect x="112.7" y="156.8" width="216.1" height="20" rx="10" fill="#FFFFFF"/>
+<text x="220.8" y="171.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">SdoUpload(node, index, sub, out)</text>
+<text x="280.8" y="233.9" font-size="13" fill="#8A3C0B">a Stopped node is refused, no frame sent</text>
+<rect x="344.8" y="252.8" width="172.4" height="20" rx="10" fill="#FFFFFF"/>
+<text x="431.1" y="267.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">Send: SDO upload request</text>
+<rect x="412.9" y="296.8" width="36.4" height="20" rx="10" fill="#FFFFFF"/>
+<text x="431.1" y="311.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">true</text>
+<rect x="351.6" y="340.8" width="158.8" height="20" rx="10" fill="#FFFFFF"/>
+<text x="431.1" y="355.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">Receive(frame, timeout)</text>
+<rect x="360.5" y="384.8" width="141.1" height="20" rx="10" fill="#FFFFFF"/>
+<text x="431.1" y="399.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">the node's SDO reply</text>
+<text x="280.8" y="461.9" font-size="13" fill="#8A3C0B">other frames meanwhile are kept, not lost</text>
+<text x="280.8" y="513.9" font-size="13" fill="#8A3C0B">4 bytes or fewer here; more in segments</text>
+<rect x="134.1" y="532.8" width="173.4" height="20" rx="10" fill="#FFFFFF"/>
+<text x="220.8" y="547.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">Result&lt;std::size_t&gt;{bytes}</text>
+</svg>

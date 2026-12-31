@@ -1,0 +1,34 @@
+---
+# Model of the figure 'one-call-through-the-layers'. Edit this file; `kokeb-docs figures` draws it. Never edit the SVGs.
+# Drawn from src/canopen_client.ipp: SdoUpload() and sdoExchange(), an expedited upload on a full client port.
+kind: seq
+id: one-call-through-the-layers
+title: "One SDO read through the layers"
+alt: >-
+  One call through the layers: your code calls SdoUpload(), the client sends the request frame through your port,
+  waits for the node's reply and returns the bytes to your code.
+reads: >-
+  Participants, left to right: Your code, Client<Port> and Your port. The steps run from top to bottom. Your code
+  sends SdoUpload(node, index, sub, out) to Client<Port>. A note over Client<Port> and Your port says: a Stopped node
+  is refused, no frame sent. Client<Port> sends Send: SDO upload request to Your port. Your port returns true to
+  Client<Port>. Client<Port> sends Receive(frame, timeout) to Your port. Your port returns the node's SDO reply to
+  Client<Port>. A note over Client<Port> and Your port says: other frames meanwhile are kept, not lost. A note over
+  Client<Port> and Your port says: 4 bytes or fewer here; more in segments. Client<Port> returns
+  Result<std::size_t>{bytes} to Your code.
+print: landscape
+sources:
+  - src/canopen_client.ipp
+participants:
+  - {id: app, label: "Your code", tone: magenta}
+  - {id: core, label: "Client<Port>", tone: green}
+  - {id: port, label: "Your port", tone: teal}
+steps:
+  - {from: app, to: core, label: "SdoUpload(node, index, sub, out)"}
+  - {note: "a Stopped node is refused, no frame sent", over: [core, port]}
+  - {from: core, to: port, label: "Send: SDO upload request"}
+  - {from: port, to: core, label: "true", return: true}
+  - {from: core, to: port, label: "Receive(frame, timeout)"}
+  - {from: port, to: core, label: "the node's SDO reply", return: true}
+  - {note: "other frames meanwhile are kept, not lost", over: [core, port]}
+  - {note: "4 bytes or fewer here; more in segments", over: [core, port]}
+  - {from: core, to: app, label: "Result<std::size_t>{bytes}", return: true}
