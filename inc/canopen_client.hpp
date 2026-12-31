@@ -31,11 +31,14 @@ namespace detail {
 
 // Optional hook: a `Declares*` concept only tests the name, the `Has*` concept the exact signature,
 // `noexcept` and the result type; the driver rejects a hook that is declared but does not match
+// The address finds a hook with any parameters; the call finds an overloaded one, whose address
+// alone is ambiguous.
 // (handbook KB-CPP20-007).
 
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 
 /// The port takes log lines: `void Log(LogLevel, const char* message) noexcept`.
 template <typename Port>
@@ -44,11 +47,12 @@ concept HasLog =
 
 /// The port declares something called `Receive`.
 template <typename Port>
-concept DeclaresReceive = requires(Port& port, CanFrame& frame) { port.Receive(frame, 0_u32); };
+concept DeclaresReceive = requires { &Port::Receive; } ||
+                          requires(Port& port, CanFrame& frame) { port.Receive(frame, 0_u32); };
 
 /// The port declares something called `NowUs`.
 template <typename Port>
-concept DeclaresNowUs = requires(Port& port) { port.NowUs(); };
+concept DeclaresNowUs = requires { &Port::NowUs; } || requires(Port& port) { port.NowUs(); };
 
 /// Log through the port, or nothing when the port has no `Log()`.
 template <typename Port>
