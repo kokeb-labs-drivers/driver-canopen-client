@@ -1,5 +1,5 @@
 ---
-# Mutation testing (ci-tools ru-mutation, pinned to the commit of v1.33.0): one edit of the driver at a time, built and
+# Mutation testing (ci-tools ru-mutation, pinned to the commit of v1.35.0): one edit of the driver at a time, built and
 # tested; a mutant no test kills is a guard no test checks. The mutants are the generated operators over inc/ and src/.
 # A measurement, not a check: it reports the kill rate and the survivors (the mutation-report artifact) and is not part
 # of the CI gate. It runs only when the code or the tests change: a pull request mutates the lines it changes, a push to
@@ -36,7 +36,7 @@ concurrency:
 jobs:
   mutation:
     name: Mutation testing
-    uses: kokeb-labs/ci-tools/.github/workflows/ru-mutation.yml@6e1a2c05bdfca17691e7f8ae9861b75cada52d9e  # v1.33.0
+    uses: kokeb-labs/ci-tools/.github/workflows/ru-mutation.yml@d89b12c69f502dfe852ee4d14af04e8cfded9c78  # v1.35.0
     permissions:
       contents: read
     with:
