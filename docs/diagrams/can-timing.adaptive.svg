@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1134" viewBox="0 0 640 1134" role="img" aria-labelledby="can-timing-title can-timing-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1134" viewBox="0 0 640 1134" role="img" aria-labelledby="can-timing-title can-timing-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" class="fk">
 <title id="can-timing-title">One dominant bit through the transceiver</title>
 <desc id="can-timing-desc">CAN timing through the SN65HVD230: the controller pulls D low, the transceiver drives the bus dominant with CANH high and CANL low, and R follows after the loop delay, with the voltages and delays of the datasheet.</desc>
 <style>
-.fk{--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
-@media (prefers-color-scheme:dark){.fk{--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}}
-:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-brand-text:#F8D27A;--fk-canvas:#0E131A;--fk-frame:#283241;--fk-hair:#252F3C;--fk-ink:#E8EDF3;--fk-ink2:#D2DAE4;--fk-muted:#9AA6B5;--fk-rail:#6C7889;--fk-slate-soft:#3A4656;--fk-slate-strong:#94A3B8;--fk-slate-text:#E2E8F0;--fk-slate-tint:#1B232E;}
-:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-brand-text:#7A360E;--fk-canvas:#FFFFFF;--fk-frame:#E2E7EE;--fk-hair:#E2E7EE;--fk-ink:#0E1726;--fk-ink2:#2B3442;--fk-muted:#566070;--fk-rail:#7C8798;--fk-slate-soft:#CBD5E1;--fk-slate-strong:#64748B;--fk-slate-text:#334155;--fk-slate-tint:#F1F4F8;}
+.fk{--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
+@media (prefers-color-scheme:dark){.fk{--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}}
+:root[data-theme="dark"] .fk,[data-md-color-scheme="slate"] .fk{--fk-brand-text:#F0CB6E;--fk-canvas:#0B0B0C;--fk-frame:#33332F;--fk-hair:#33332F;--fk-ink:#F7F6F2;--fk-ink2:#D6D5D1;--fk-muted:#B4B3AF;--fk-rail:#8D8C89;--fk-slate-soft:#4D4C4A;--fk-slate-strong:#8D8C89;--fk-slate-text:#D6D5D1;--fk-slate-tint:#232321;}
+:root[data-theme="light"] .fk,[data-md-color-scheme="default"] .fk{--fk-brand-text:#5A420D;--fk-canvas:#FFFFFF;--fk-frame:#D6D5D1;--fk-hair:#D6D5D1;--fk-ink:#0B0B0C;--fk-ink2:#33332F;--fk-muted:#4D4C4A;--fk-rail:#6A6967;--fk-slate-soft:#CFCEC9;--fk-slate-strong:#6A6967;--fk-slate-text:#33332F;--fk-slate-tint:#F2F1EC;}
 .fk-f-brand-text{fill:var(--fk-brand-text)}.fk-s-brand-text{stroke:var(--fk-brand-text)}
 .fk-f-canvas{fill:var(--fk-canvas)}.fk-s-canvas{stroke:var(--fk-canvas)}
 .fk-f-frame{fill:var(--fk-frame)}.fk-s-frame{stroke:var(--fk-frame)}
@@ -76,38 +76,38 @@
 <text x="147.3" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">recessive</text>
 <text x="325.2" y="175.8" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">dominant</text>
 <text x="522.9" y="207.9" font-size="14" font-weight="600" text-anchor="middle" class="fk-f-slate-text">recessive</text>
-<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">D</text>
-<text x="32" y="304.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CANH</text>
-<text x="32" y="352.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CANL</text>
-<text x="32" y="400.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">R</text>
+<text x="32" y="256.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">D</text>
+<text x="32" y="304.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CANH</text>
+<text x="32" y="352.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">CANL</text>
+<text x="32" y="400.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">R</text>
 <text x="206.6" y="430.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">t(LOOP1)</text>
 <text x="443.8" y="430.1" font-size="14" font-weight="700" text-anchor="middle" class="fk-f-ink">t(LOOP2)</text>
 <text x="32" y="477.5" font-size="17" font-weight="700" class="fk-f-ink">Timing values</text>
-<text x="32" y="513.9" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">rate</text>
+<text x="32" y="513.9" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">rate</text>
 <text x="608" y="513.9" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">max 1 Mbit/s</text>
 <text x="32" y="534.2" font-size="15" class="fk-f-ink2">Data rate</text>
 <text x="32" y="554.3" font-size="14" class="fk-f-muted">Datasheet 1 Features, p. 1</text>
-<text x="32" y="586.8" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">t(LOOP1)</text>
+<text x="32" y="586.8" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">t(LOOP1)</text>
 <text x="608" y="586.8" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 70 · max 115 ns</text>
 <text x="32" y="607" font-size="15" class="fk-f-ink2">Total loop delay, D to R, recessive to dominant</text>
 <text x="32" y="627.2" font-size="14" class="fk-f-muted">Datasheet 8.9 Switching Characteristics: Device, p. 8</text>
-<text x="32" y="659.6" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">t(LOOP2)</text>
+<text x="32" y="659.6" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">t(LOOP2)</text>
 <text x="608" y="659.6" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 100 · max 135 ns</text>
 <text x="32" y="679.9" font-size="15" class="fk-f-ink2">Total loop delay, D to R, dominant to recessive</text>
 <text x="32" y="700" font-size="14" class="fk-f-muted">Datasheet 8.9 Switching Characteristics: Device, p. 8</text>
-<text x="32" y="732.5" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOH CANH</text>
+<text x="32" y="732.5" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOH CANH</text>
 <text x="608" y="732.5" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 2.45 V</text>
 <text x="32" y="752.7" font-size="15" class="fk-f-ink2">Bus output voltage, dominant, CANH</text>
 <text x="32" y="772.9" font-size="14" class="fk-f-muted">Datasheet 8.5 Electrical Characteristics: Driver, p. 7</text>
-<text x="32" y="805.3" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOH CANL</text>
+<text x="32" y="805.3" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOH CANL</text>
 <text x="608" y="805.3" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 0.5 · max 1.25 V</text>
 <text x="32" y="825.6" font-size="15" class="fk-f-ink2">Bus output voltage, dominant, CANL</text>
 <text x="32" y="845.7" font-size="14" class="fk-f-muted">Datasheet 8.5 Electrical Characteristics: Driver, p. 7</text>
-<text x="32" y="878.2" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOL</text>
+<text x="32" y="878.2" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOL</text>
 <text x="608" y="878.2" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">typ 2.3 V</text>
 <text x="32" y="898.4" font-size="15" class="fk-f-ink2">Bus output voltage, recessive, CANH and CANL</text>
 <text x="32" y="918.6" font-size="14" class="fk-f-muted">Datasheet 8.5 Electrical Characteristics: Driver, p. 7</text>
-<text x="32" y="951" font-size="15" font-weight="700" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOD(D)</text>
+<text x="32" y="951" font-size="15" font-weight="700" font-family="'IBM Plex Mono', 'SFMono-Regular', Menlo, Consolas, monospace" class="fk-f-ink">VOD(D)</text>
 <text x="608" y="951" font-size="15" font-weight="700" text-anchor="end" class="fk-f-ink">min 1.5 · typ 2 · max 3 V</text>
 <text x="32" y="971.3" font-size="15" class="fk-f-ink2">Differential output voltage, dominant, 60 Ω load</text>
 <text x="32" y="991.4" font-size="14" class="fk-f-muted">Datasheet 8.5 Electrical Characteristics: Driver, p. 7</text>
